@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoSort - Smart Waste Segregation Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">♻ EcoSort</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#explore">Explore</a>
+        <a href="#about">About</a>
+    </nav>
+    <span class="sdg">SDG 12</span>
+</header>
+
+<section class="hero" id="home">
+    <span class="eyebrow">A GREENER TOMORROW</span>
+
+    <h1>Right waste.<br>Right place.</h1>
+
+    <h3>Sort Smart. Waste Less. Save Earth.</h3>
+
+    <p>Not sure where your waste belongs?
+       Find the right way to dispose of it.</p>
+
+    <form id="searchForm" class="search-box">
+        <input type="text" id="wasteInput"
+               placeholder="Search a waste item..."
+               aria-label="Waste item">
+        <button type="submit">Search</button>
+    </form>
+
+    <div class="suggestions">
+        <span>Try:</span>
+        <button data-search="plastic bottle">Plastic bottle</button>
+        <button data-search="banana peel">Banana peel</button>
+        <button data-search="battery">Battery</button>
+    </div>
+</section>
+
+<main>
+
+    <section id="result" class="result" aria-live="polite" hidden></section>
+
+    <section id="categories">
+        <h2>Know your waste</h2>
+        <p class="subtitle">Every waste item has a right place.</p>
+
+        <div class="categories">
+
+            <button class="category wet" data-filter="Wet Waste">
+                <span class="category-icon">🍃</span>
+                <h3>Wet Waste</h3>
+                <p>Food and organic waste</p>
+            </button>
+
+            <button class="category dry" data-filter="Dry Waste">
+                <span class="category-icon">♻️</span>
+                <h3>Dry Waste</h3>
+                <p>Paper, plastic and glass</p>
+            </button>
+
+            <button class="category electronic" data-filter="E-Waste">
+                <span class="category-icon">🔋</span>
+                <h3>E-Waste</h3>
+                <p>Electronic items and batteries</p>
+            </button>
+
+        </div>
+    </section>
+
+    <section id="explore">
+        <h2>Explore waste items</h2>
+        <p class="subtitle">Learn how to dispose of everyday items.</p>
+
+        <div class="filters">
+            <button class="active" data-filter="All">All</button>
+            <button data-filter="Wet Waste">Wet Waste</button>
+            <button data-filter="Dry Waste">Dry Waste</button>
+            <button data-filter="E-Waste">E-Waste</button>
+        </div>
+
+        <div id="wasteItems" class="waste-grid"></div>
+    </section>
+
+    <section class="eco-tip">
+        <span class="tip-icon">🌱</span>
+        <div>
+            <h3>Eco Tip</h3>
+            <p>Keep wet and dry waste separate.
+               Clean and dry recyclable containers before
+               handing them over to your waste collector.</p>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>Small actions. Big impact.</h2>
+        <p>EcoSort promotes responsible waste management
+           by helping people identify waste categories
+           and follow proper disposal methods.</p>
+
+        <div class="sdg-info">
+            <strong>SDG 12</strong>
+            <p>Responsible Consumption and Production</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h2>♻ EcoSort</h2>
+    <p>Sort Smart. Waste Less. Save Earth.</p>
+    <p>Supporting a cleaner and greener future.</p>
+    <hr>
+    <small>© 2026 EcoSort | Programming Paradigms Project</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
